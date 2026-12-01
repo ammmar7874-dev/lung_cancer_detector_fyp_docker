@@ -25,3 +25,13 @@ ios/Flutter/Flutter.framework/
 # Project Specific
 backend/venv/
 backend/.venv/
+
+# secrets — never commit
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist

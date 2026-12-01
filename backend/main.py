@@ -1,3 +1,4 @@
+import os
 import io
 import torch
 import torch.nn as nn
@@ -9,7 +10,7 @@ import google.generativeai as genai
 app = FastAPI(title="Lung Cancer Detection API")
 
 # Configure the Gemini API with your new key
-genai.configure(api_key="REMOVED_API_KEY")
+genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 # Try using the 'v1' stable version name
 gemini_model = genai.GenerativeModel('gemini-1.5-flash-latest')
 
